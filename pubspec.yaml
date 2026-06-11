@@ -1,0 +1,57 @@
+name: hatodhub
+description: HatodHub - Earn Daily. Ride Local. Move Together.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^8.1.0
+  geolocator: ^12.0.0
+  http: ^1.2.0
+  permission_handler: ^12.0.0
+  mobile_scanner: ^5.2.3
+  intl: ^0.19.0
+  qr_flutter: ^4.1.0
+  gal: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/sidecar.png"
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo-phase1.svg
+    - assets/logo-phase2.svg
+    - assets/logo-phase3.svg
+    - assets/logo-phase4.svg
+    - assets/hatodhublogo.svg
+    - assets/pedicab.png
+    - assets/landing-bg.png
+    - assets/google_logo.svg
+    - assets/hatodhub-sidecarlogo.svg
+    - assets/HatodHubLogo.png
+    - assets/HatodHubonly.svg
+    - assets/user_avatar.png
+    - assets/nearby_location.png
+    - assets/gmaps_bg.png
+    - assets/gmaps_sample_bg.png
+    - assets/sidecar.png
+

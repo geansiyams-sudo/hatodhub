@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "542785794525",
+    "project_id": "hatodhub",
+    "storage_bucket": "hatodhub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542785794525:android:6cc1791cbc2d2acd4f0634",
+        "android_client_info": {
+          "package_name": "com.amertech.hatodhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOOSwWwfOPBEt1LiFCU9Rljy7ldKMBjQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542785794525:android:d9da95897a5ac6e54f0634",
+        "android_client_info": {
+          "package_name": "com.example.hatodhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOOSwWwfOPBEt1LiFCU9Rljy7ldKMBjQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
